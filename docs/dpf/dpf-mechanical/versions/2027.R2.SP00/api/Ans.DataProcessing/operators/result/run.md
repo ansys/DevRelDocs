@@ -34,33 +34,35 @@ op = run(mapdl_exe_path=my_mapdl_exe_path,working_dir=my_working_dir,number_of_p
 
 ### mapdl_exe_path
 
+Path to the MAPDL executable. When not specified, AWP_ROOT272 must defined in the environment.
+
 **Type:** *LinkableInput*
 
 ### working_dir
+
+Working directory for MAPDL. When not specified, a temporary directory will be used.
 
 **Type:** *LinkableInput*
 
 ### number_of_processes
 
-Set the number of MPI processes used for resolution (default is 2)
+Set the number of MPI processes used for resolution (default is to let MAPDL choose)
 
 **Type:** *LinkableInput*
 
 ### number_of_threads
 
-Set the number of threads used for resolution (default is 1)
+Set the number of threads used for resolution (default is to let MAPDL choose)
 
 **Type:** *LinkableInput*
 
 ### data_sources
 
-data sources containing the input file.
+data sources containing the input file. It must contain an .inp or .dat file. All the files of the data sources will be copied to the working directory.
 
 **Type:** *LinkableInput*
 
 ### server_mode
-
-used when a user includes commands in the input file allowing to launch DPF server inside MAPDL to interact with MAPDL using DPF client API
 
 **Type:** *LinkableInput*
 
@@ -68,7 +70,7 @@ used when a user includes commands in the input file allowing to launch DPF serv
 
 ### data_sources
 
-returns the data source if the server_mode pin is not set to yes
+returns the data source if the server_mode pin is not set to yes. The data source will contain the results path for simple cases. For complex cases (multi analysis, distributed results, custom job name), the caller must build the data source.
 
 **Type:** *LinkableOutput*
 
