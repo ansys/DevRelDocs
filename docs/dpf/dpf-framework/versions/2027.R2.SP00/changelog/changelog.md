@@ -1,6 +1,6 @@
 # Changelog
 
-Changes since the last released version for DPF 27.2.pre0 (as of 2026-11-27).
+Changes since the last released version for DPF 27.2.pre0 (as of 2026-11-30).
 
 This changelog is organized by category, with sections for different types of updates (new features, bug fixes, changes, performance improvements).
 
@@ -13,9 +13,9 @@ The following table shows which components have updates in each category.
 | femutils | [2 items](#Features_femutils) |[3 items](#Fixes_femutils) |
 | framework | [5 items](#Features_framework) |[2 items](#Fixes_framework) |
 | grpc |  |[1 item](#Fixes_grpc) |
-| hdf5 | [2 items](#Features_hdf5) | |
+| hdf5 | [3 items](#Features_hdf5) | |
 | hgp | [1 item](#Features_hgp) |[2 items](#Fixes_hgp) |
-| lsdyna | [1 item](#Features_lsdyna) |[1 item](#Fixes_lsdyna) |
+| lsdyna | [2 items](#Features_lsdyna) |[1 item](#Fixes_lsdyna) |
 | mapdl | [6 items](#Features_mapdl) |[3 items](#Fixes_mapdl) |
 | math |  |[1 item](#Fixes_math) |
 | mechanial | [1 item](#Features_mechanial) | |
@@ -202,6 +202,11 @@ The following table shows which components have updates in each category.
 ## hdf5
 ### <a id="Features_hdf5"></a> Features
 
+- Parallelize the use of pre_process_scopings operator in the H5 plugin:
+  > Improve performance of reading results from hdf5.
+  >
+  > 
+
 - Handle ply and shell position layouts per entity in field operations:
   > 
   >
@@ -261,6 +266,9 @@ The following table shows which components have updates in each category.
   > 
 ## lsdyna
 ### <a id="Features_lsdyna"></a> Features
+
+- Support binout trhist branch (#297):
+  > 
 
 - Support binout traleh branch (#274):
   > 
@@ -3419,6 +3427,8 @@ Upgraded documentation
 
   > 0.1.4: Performance improvement.
 
+  > 0.1.5: Bound extrapolation scratch storage by the largest default copy; keep ply support with a layer-independent row for extrapolated entities; handle null mesh support.
+
 
 - [rescope_custom_type_field](https://ansys-a.devportal.io/docs/dpf-framework-2027-r2/operator-specifications/scoping/rescope_custom_type_field.md)
 
@@ -3431,6 +3441,8 @@ Upgraded documentation
   > 0.1.3: Handle time or frequency steps location correctly.
 
   > 0.1.4: Performance improvement.
+
+  > 0.1.5: Bound extrapolation scratch storage by the largest default copy; keep ply support with a layer-independent row for extrapolated entities; handle null mesh support.
 
 
 - [rescope_fc](https://ansys-a.devportal.io/docs/dpf-framework-2027-r2/operator-specifications/scoping/rescope_fc.md)
@@ -3459,6 +3471,8 @@ Upgraded documentation
   > 0.1.3: Handle time or frequency steps location correctly.
 
   > 0.1.4: Performance improvement.
+
+  > 0.1.5: Bound extrapolation scratch storage by the largest default copy; keep ply support with a layer-independent row for extrapolated entities; handle null mesh support.
 
 
 - [scoping_get_attribute](https://ansys-a.devportal.io/docs/dpf-framework-2027-r2/operator-specifications/scoping/scoping_get_attribute.md)
@@ -3514,6 +3528,8 @@ Upgraded documentation
   > 0.0.2: Fix use of odd and even in pin description
 
   > 0.0.3: Improve error messages: operator now throws typed, structured exceptions with actionable suggestions and machine-readable attributes.
+
+  > 0.0.4: The default for ZSTD export is now not to use multithreading.
 
 
 - [import_symbolic_workflow](https://ansys-a.devportal.io/docs/dpf-framework-2027-r2/operator-specifications/serialization/import_symbolic_workflow.md)
