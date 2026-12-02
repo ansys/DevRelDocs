@@ -1,4 +1,4 @@
-# Examples
+# Overview
 
 The examples provided with OpticStudio cover a wide variety of applications, in the sequential as well as the non-sequential mode of OpticStudio. The use of all types of editors is demonstrated as well as various tools and analyses (including modifying settings and retrieving results). The applications range from optimization and tolerancing to systems with CAD objects and volume physics.
 
@@ -46,7 +46,7 @@ The Examples can be found in two ways:
 If you have OpticStudio installed in the default directory via the installer (C:\\Program Files\\Zemax OpticStudio), then in order to run a Matlab file, you can simply execute the *.m  without any modification.  If you changed the default directory, you will to find the NET.addAssembly line which is hard coded to point to the ZOSAPI_NetHelper.dll and change the file path from the default (C:\\Program Files\\Zemax OpticStudio\\ZOS-API\\Libraries\\ZOSAPI_NetHelper.dll).
 
 In order to run a Python file, you will need to have pywin32 as well as the Matplotlib module (which also installs Numpy) already downloaded and installed. Pywin32 is required for COM languages to communicate with our API.  Several Python files for both numerical analysis as well as plotting rely on these two modules.  You can find more information on our Getting Started with Python Knowledgebase Article.  To run a C# or C++ file, first go Programming tab in OpticStudio, select the desired language and click Standalone Application.  
-![](../images/standalone_app_loc.png)
+![OpticStudio Programming tab with Standalone Application option](../images/standalone_app_loc.png)
 
 A new solution will be created in the Zemax\\ZOS-API Projects folder.  From here, copy and paste the desired file into the new solution’s Program.cs or Program.cpp file. You can then build and run the executable.
 
