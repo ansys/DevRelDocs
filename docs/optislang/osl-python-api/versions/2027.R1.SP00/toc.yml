@@ -1,5 +1,7 @@
 - name: Introduction
   href: index.md
+- name: Changelog
+  href: changelog.md
 - name: Data types
   items:
   - name: custom_types
@@ -80,5 +82,3 @@
     href: modules/_optiSLang_Actors.md
   - name: _optiSLang_Kernel
     href: modules/_optiSLang_Kernel.md
-- name: Changelog
-  href: changelog.md

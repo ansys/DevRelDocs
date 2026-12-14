@@ -2,7 +2,9 @@
 
 ## 2027 R1
 
-No documentation changes for this release.
+### Fixed
+
+- Class pages list inherited members and name the parent class. Members that have no type annotation are included.
 
 ## 2026 R1
 

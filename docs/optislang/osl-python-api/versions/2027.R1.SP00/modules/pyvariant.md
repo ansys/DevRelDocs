@@ -4,6 +4,8 @@
 
 ## *class* pyvariant.InterpolationType
 
+Bases: `enum`
+
 **Enumeration**
 
 <a id="pyvariant.InterpolationType.Linear"></a>
@@ -18,25 +20,572 @@
 
 #### Spline *= pyvariant.InterpolationType.Spline*
 
+<a id="pyvariant.InterpolationType.__abs__"></a>
+
+#### \_\_abs_\_()
+
+abs(self)
+
+<a id="pyvariant.InterpolationType.__add__"></a>
+
+#### \_\_add_\_(value, /)
+
+Return self+value.
+
+<a id="pyvariant.InterpolationType.__and__"></a>
+
+#### \_\_and_\_(value, /)
+
+Return self&value.
+
+<a id="pyvariant.InterpolationType.__bool__"></a>
+
+#### \_\_bool_\_()
+
+True if self else False
+
+<a id="pyvariant.InterpolationType.__ceil__"></a>
+
+#### \_\_ceil_\_()
+
+Ceiling of an Integral returns itself.
+
+<a id="pyvariant.InterpolationType.__class__"></a>
+
+#### \_\_class_\_
+
+alias of `type`
+
+<a id="pyvariant.InterpolationType.__delattr__"></a>
+
+#### \_\_delattr_\_(name, /)
+
+Implement delattr(self, name).
+
+<a id="pyvariant.InterpolationType.__dir__"></a>
+
+#### \_\_dir_\_()
+
+Default dir() implementation.
+
+<a id="pyvariant.InterpolationType.__divmod__"></a>
+
+#### \_\_divmod_\_(value, /)
+
+Return divmod(self, value).
+
+<a id="pyvariant.InterpolationType.__eq__"></a>
+
+#### \_\_eq_\_(value, /)
+
+Return self==value.
+
+<a id="pyvariant.InterpolationType.__float__"></a>
+
+#### \_\_float_\_()
+
+float(self)
+
+<a id="pyvariant.InterpolationType.__floor__"></a>
+
+#### \_\_floor_\_()
+
+Flooring an Integral returns itself.
+
+<a id="pyvariant.InterpolationType.__floordiv__"></a>
+
+#### \_\_floordiv_\_(value, /)
+
+Return self//value.
+
+<a id="pyvariant.InterpolationType.__format__"></a>
+
+#### \_\_format_\_(format_spec, /)
+
+Convert to a string according to format_spec.
+
+<a id="pyvariant.InterpolationType.__ge__"></a>
+
+#### \_\_ge_\_(value, /)
+
+Return self>=value.
+
+<a id="pyvariant.InterpolationType.__getattribute__"></a>
+
+#### \_\_getattribute_\_(name, /)
+
+Return getattr(self, name).
+
+<a id="pyvariant.InterpolationType.__getnewargs__"></a>
+
+#### \_\_getnewargs_\_()
+
+<a id="pyvariant.InterpolationType.__getstate__"></a>
+
+#### \_\_getstate_\_()
+
+Helper for pickle.
+
+<a id="pyvariant.InterpolationType.__gt__"></a>
+
+#### \_\_gt_\_(value, /)
+
+Return self>value.
+
+<a id="pyvariant.InterpolationType.__hash__"></a>
+
+#### \_\_hash_\_()
+
+Return hash(self).
+
+<a id="pyvariant.InterpolationType.__index__"></a>
+
+#### \_\_index_\_()
+
+Return self converted to an integer, if self is suitable for use as an index into a list.
+
+<a id="pyvariant.InterpolationType.__init__"></a>
+
+#### \_\_init_\_()
+
+<a id="pyvariant.InterpolationType.__init_subclass__"></a>
+
+#### \_\_init_subclass_\_()
+
+This method is called when a class is subclassed.
+
+The default implementation does nothing. It may be
+overridden to extend subclasses.
+
+<a id="pyvariant.InterpolationType.__int__"></a>
+
+#### \_\_int_\_()
+
+int(self)
+
+<a id="pyvariant.InterpolationType.__invert__"></a>
+
+#### \_\_invert_\_()
+
+~self
+
+<a id="pyvariant.InterpolationType.__le__"></a>
+
+#### \_\_le_\_(value, /)
+
+Return self<=value.
+
+<a id="pyvariant.InterpolationType.__lshift__"></a>
+
+#### \_\_lshift_\_(value, /)
+
+Return self<<value.
+
+<a id="pyvariant.InterpolationType.__lt__"></a>
+
+#### \_\_lt_\_(value, /)
+
+Return self<value.
+
+<a id="pyvariant.InterpolationType.__mod__"></a>
+
+#### \_\_mod_\_(value, /)
+
+Return self%value.
+
+<a id="pyvariant.InterpolationType.__mul__"></a>
+
+#### \_\_mul_\_(value, /)
+
+Return self\*value.
+
+<a id="pyvariant.InterpolationType.__ne__"></a>
+
+#### \_\_ne_\_(value, /)
+
+Return self!=value.
+
+<a id="pyvariant.InterpolationType.__neg__"></a>
+
+#### \_\_neg_\_()
+
+-self
+
+<a id="pyvariant.InterpolationType.__new__"></a>
+
+#### \_\_new_\_(\*\*kwargs)
+
+<a id="pyvariant.InterpolationType.__or__"></a>
+
+#### \_\_or_\_(value, /)
+
+Return self|value.
+
+<a id="pyvariant.InterpolationType.__pos__"></a>
+
+#### \_\_pos_\_()
+
++self
+
+<a id="pyvariant.InterpolationType.__pow__"></a>
+
+#### \_\_pow_\_(value, mod=None, /)
+
+Return pow(self, value, mod).
+
+<a id="pyvariant.InterpolationType.__radd__"></a>
+
+#### \_\_radd_\_(value, /)
+
+Return value+self.
+
+<a id="pyvariant.InterpolationType.__rand__"></a>
+
+#### \_\_rand_\_(value, /)
+
+Return value&self.
+
+<a id="pyvariant.InterpolationType.__rdivmod__"></a>
+
+#### \_\_rdivmod_\_(value, /)
+
+Return divmod(value, self).
+
+<a id="pyvariant.InterpolationType.__reduce__"></a>
+
+#### \_\_reduce_\_()
+
+Helper for pickle.
+
+<a id="pyvariant.InterpolationType.__reduce_ex__"></a>
+
+#### \_\_reduce_ex_\_(protocol, /)
+
+Helper for pickle.
+
+<a id="pyvariant.InterpolationType.__repr__"></a>
+
+#### \_\_repr_\_()
+
+Return repr(self).
+
+<a id="pyvariant.InterpolationType.__rfloordiv__"></a>
+
+#### \_\_rfloordiv_\_(value, /)
+
+Return value//self.
+
+<a id="pyvariant.InterpolationType.__rlshift__"></a>
+
+#### \_\_rlshift_\_(value, /)
+
+Return value<<self.
+
+<a id="pyvariant.InterpolationType.__rmod__"></a>
+
+#### \_\_rmod_\_(value, /)
+
+Return value%self.
+
+<a id="pyvariant.InterpolationType.__rmul__"></a>
+
+#### \_\_rmul_\_(value, /)
+
+Return value\*self.
+
+<a id="pyvariant.InterpolationType.__ror__"></a>
+
+#### \_\_ror_\_(value, /)
+
+Return value|self.
+
+<a id="pyvariant.InterpolationType.__round__"></a>
+
+#### \_\_round_\_()
+
+Rounding an Integral returns itself.
+
+Rounding with an ndigits argument also returns an integer.
+
+<a id="pyvariant.InterpolationType.__rpow__"></a>
+
+#### \_\_rpow_\_(value, mod=None, /)
+
+Return pow(value, self, mod).
+
+<a id="pyvariant.InterpolationType.__rrshift__"></a>
+
+#### \_\_rrshift_\_(value, /)
+
+Return value>>self.
+
+<a id="pyvariant.InterpolationType.__rshift__"></a>
+
+#### \_\_rshift_\_(value, /)
+
+Return self>>value.
+
+<a id="pyvariant.InterpolationType.__rsub__"></a>
+
+#### \_\_rsub_\_(value, /)
+
+Return value-self.
+
+<a id="pyvariant.InterpolationType.__rtruediv__"></a>
+
+#### \_\_rtruediv_\_(value, /)
+
+Return value/self.
+
+<a id="pyvariant.InterpolationType.__rxor__"></a>
+
+#### \_\_rxor_\_(value, /)
+
+Return value^self.
+
+<a id="pyvariant.InterpolationType.__setattr__"></a>
+
+#### \_\_setattr_\_(name, value, /)
+
+Implement setattr(self, name, value).
+
+<a id="pyvariant.InterpolationType.__sizeof__"></a>
+
+#### \_\_sizeof_\_()
+
+Returns size in memory, in bytes.
+
+<a id="pyvariant.InterpolationType.__str__"></a>
+
+#### \_\_str_\_()
+
+Return str(self).
+
+<a id="pyvariant.InterpolationType.__sub__"></a>
+
+#### \_\_sub_\_(value, /)
+
+Return self-value.
+
+<a id="pyvariant.InterpolationType.__subclasshook__"></a>
+
+#### \_\_subclasshook_\_()
+
+Abstract classes can override this to customize issubclass().
+
+This is invoked early on by abc.ABCMeta._\_subclasscheck_\_().
+It should return True, False or NotImplemented.  If it returns
+NotImplemented, the normal algorithm is used.  Otherwise, it
+overrides the normal algorithm (and the outcome is cached).
+
+<a id="pyvariant.InterpolationType.__truediv__"></a>
+
+#### \_\_truediv_\_(value, /)
+
+Return self/value.
+
+<a id="pyvariant.InterpolationType.__trunc__"></a>
+
+#### \_\_trunc_\_()
+
+Truncating an Integral returns itself.
+
+<a id="pyvariant.InterpolationType.__xor__"></a>
+
+#### \_\_xor_\_(value, /)
+
+Return self^value.
+
+<a id="pyvariant.InterpolationType.as_integer_ratio"></a>
+
+#### as_integer_ratio()
+
+Return a pair of integers, whose ratio is equal to the original int.
+
+The ratio is in lowest terms and has a positive denominator.
+
+```pycon
+>>> (10).as_integer_ratio()
+(10, 1)
+>>> (-10).as_integer_ratio()
+(-10, 1)
+>>> (0).as_integer_ratio()
+(0, 1)
+```
+
+<a id="pyvariant.InterpolationType.bit_count"></a>
+
+#### bit_count()
+
+Number of ones in the binary representation of the absolute value of self.
+
+Also known as the population count.
+
+```pycon
+>>> bin(13)
+'0b1101'
+>>> (13).bit_count()
+3
+```
+
+<a id="pyvariant.InterpolationType.bit_length"></a>
+
+#### bit_length()
+
+Number of bits necessary to represent self in binary.
+
+```pycon
+>>> bin(37)
+'0b100101'
+>>> (37).bit_length()
+6
+```
+
+<a id="pyvariant.InterpolationType.conjugate"></a>
+
+#### conjugate()
+
+Returns self, the complex conjugate of any int.
+
+<a id="pyvariant.InterpolationType.denominator"></a>
+
+#### denominator
+
+the denominator of a rational number in lowest terms
+
+<a id="pyvariant.InterpolationType.from_bytes"></a>
+
+#### from_bytes(byteorder='big', \*, signed=False)
+
+Return the integer represented by the given array of bytes.
+
+bytes
+: Holds the array of bytes to convert.  The argument must either
+  support the buffer protocol or be an iterable object producing
+  bytes.  Bytes and bytearray are examples of built-in objects that
+  support the buffer protocol.
+
+byteorder
+: The byte order used to represent the integer.  If byteorder is
+  ‘big’, the most significant byte is at the beginning of the byte
+  array.  If byteorder is ‘little’, the most significant byte is at
+  the end of the byte array.  To request the native byte order of
+  the host system, use sys.byteorder as the byte order value.
+  Default is to use ‘big’.
+
+signed
+: Indicates whether two’s complement is used to represent the
+  integer.
+
+<a id="pyvariant.InterpolationType.imag"></a>
+
+#### imag
+
+the imaginary part of a complex number
+
+<a id="pyvariant.InterpolationType.is_integer"></a>
+
+#### is_integer()
+
+Returns True. Exists for duck type compatibility with float.is_integer.
+
+<a id="pyvariant.InterpolationType.name"></a>
+
+#### name
+
+<a id="pyvariant.InterpolationType.numerator"></a>
+
+#### numerator
+
+the numerator of a rational number in lowest terms
+
+<a id="pyvariant.InterpolationType.real"></a>
+
+#### real
+
+the real part of a complex number
+
+<a id="pyvariant.InterpolationType.to_bytes"></a>
+
+#### to_bytes(length=1, byteorder='big', \*, signed=False)
+
+Return an array of bytes representing an integer.
+
+length
+: Length of bytes object to use.  An OverflowError is raised if
+  the integer is not representable with the given number of bytes.
+  Default is length 1.
+
+byteorder
+: The byte order used to represent the integer.  If byteorder is
+  ‘big’, the most significant byte is at the beginning of the byte
+  array.  If byteorder is ‘little’, the most significant byte is at
+  the end of the byte array.  To request the native byte order of
+  the host system, use sys.byteorder as the byte order value.
+  Default is to use ‘big’.
+
+signed
+: Determines whether two’s complement is used to represent the
+  integer.  If signed is False and a negative integer is given,
+  an OverflowError is raised.
+
 <a id="pyvariant.VariantD"></a>
 
 ## *class* pyvariant.VariantD
+
+Bases: `instance`
 
 <a id="pyvariant.VariantD.__add__"></a>
 
 #### \_\_add_\_(arg2: [VariantD](#pyvariant.VariantD)) → object
 
+<a id="pyvariant.VariantD.__class__"></a>
+
+#### \_\_class_\_
+
+alias of `class`
+
 <a id="pyvariant.VariantD.__complex__"></a>
 
 #### \_\_complex_\_() → object
+
+<a id="pyvariant.VariantD.__delattr__"></a>
+
+#### \_\_delattr_\_(name, /)
+
+Implement delattr(self, name).
+
+<a id="pyvariant.VariantD.__dict__"></a>
+
+#### \_\_dict_\_ *= mappingproxy({'_\_module_\_': 'pyvariant', '_\_doc_\_': None, '_\_reduce_\_': <Boost.Python.function object at 0x1b27b80>, '_\_instance_size_\_': 40, '_\_init_\_': <Boost.Python.function object at 0x27988f0>, '_\_add_\_': <Boost.Python.function object at 0x2798950>, '_\_sub_\_': <Boost.Python.function object at 0x27989b0>, '_\_mul_\_': <Boost.Python.function object at 0x2795780>, '_\_truediv_\_': <Boost.Python.function object at 0x2798e40>, '_\_eq_\_': <Boost.Python.function object at 0x2798ec0>, '_\_lt_\_': <Boost.Python.function object at 0x2798f40>, '_\_le_\_': <Boost.Python.function object at 0x2798fc0>, '_\_gt_\_': <Boost.Python.function object at 0x2799040>, '_\_ge_\_': <Boost.Python.function object at 0x27990c0>, '_\_complex_\_': <Boost.Python.function object at 0x2799140>, '_\_str_\_': <Boost.Python.function object at 0x27991c0>, '_\_repr_\_': <Boost.Python.function object at 0x2799240>, '_\_safe_for_unpickling_\_': True, '_\_getstate_manages_dict_\_': True, '_\_getinitargs_\_': <Boost.Python.function object at 0x27992c0>, '_\_getstate_\_': <Boost.Python.function object at 0x2799340>, '_\_setstate_\_': <Boost.Python.function object at 0x27993c0>, 'get_value': <Boost.Python.function object at 0x27994c0>, 'size1': <Boost.Python.function object at 0x2799540>, 'size2': <Boost.Python.function object at 0x2799820>, '_\_annotations_\_': {}})*
+
+<a id="pyvariant.VariantD.__dir__"></a>
+
+#### \_\_dir_\_()
+
+Default dir() implementation.
 
 <a id="pyvariant.VariantD.__eq__"></a>
 
 #### \_\_eq_\_(arg2: [VariantD](#pyvariant.VariantD)) → object
 
+<a id="pyvariant.VariantD.__format__"></a>
+
+#### \_\_format_\_(format_spec, /)
+
+Default object formatter.
+
+Return str(self) if format_spec is empty. Raise TypeError otherwise.
+
 <a id="pyvariant.VariantD.__ge__"></a>
 
 #### \_\_ge_\_(arg2: [VariantD](#pyvariant.VariantD)) → object
+
+<a id="pyvariant.VariantD.__getattribute__"></a>
+
+#### \_\_getattribute_\_(name, /)
+
+Return getattr(self, name).
 
 <a id="pyvariant.VariantD.__getinitargs__"></a>
 
@@ -53,6 +602,12 @@
 <a id="pyvariant.VariantD.__gt__"></a>
 
 #### \_\_gt_\_(arg2: [VariantD](#pyvariant.VariantD)) → object
+
+<a id="pyvariant.VariantD.__hash__"></a>
+
+#### \_\_hash_\_()
+
+Return hash(self).
 
 <a id="pyvariant.VariantD.__init__"></a>
 
@@ -76,6 +631,15 @@
 
 [5] Create a signal or xydata by passing channels and abscissa as nested lists resp. list. The matrix containing the channels can be transposed on demand.
 
+<a id="pyvariant.VariantD.__init_subclass__"></a>
+
+#### \_\_init_subclass_\_()
+
+This method is called when a class is subclassed.
+
+The default implementation does nothing. It may be
+overridden to extend subclasses.
+
 <a id="pyvariant.VariantD.__le__"></a>
 
 #### \_\_le_\_(arg2: [VariantD](#pyvariant.VariantD)) → object
@@ -88,6 +652,22 @@
 
 #### \_\_mul_\_(arg2: [VariantD](#pyvariant.VariantD)) → object
 
+<a id="pyvariant.VariantD.__ne__"></a>
+
+#### \_\_ne_\_(value, /)
+
+Return self!=value.
+
+<a id="pyvariant.VariantD.__new__"></a>
+
+#### \_\_new_\_(\*\*kwargs)
+
+<a id="pyvariant.VariantD.__reduce_ex__"></a>
+
+#### \_\_reduce_ex_\_(protocol, /)
+
+Helper for pickle.
+
 <a id="pyvariant.VariantD.__repr__"></a>
 
 #### \_\_repr_\_() → object
@@ -96,9 +676,21 @@
 
 #### \_\_safe_for_unpickling_\_ *= True*
 
+<a id="pyvariant.VariantD.__setattr__"></a>
+
+#### \_\_setattr_\_(name, value, /)
+
+Implement setattr(self, name, value).
+
 <a id="pyvariant.VariantD.__setstate__"></a>
 
 #### \_\_setstate_\_(arg2: tuple)
+
+<a id="pyvariant.VariantD.__sizeof__"></a>
+
+#### \_\_sizeof_\_()
+
+Size of object in memory, in bytes.
 
 <a id="pyvariant.VariantD.__str__"></a>
 
@@ -108,9 +700,24 @@
 
 #### \_\_sub_\_(arg2: [VariantD](#pyvariant.VariantD)) → object
 
+<a id="pyvariant.VariantD.__subclasshook__"></a>
+
+#### \_\_subclasshook_\_()
+
+Abstract classes can override this to customize issubclass().
+
+This is invoked early on by abc.ABCMeta._\_subclasscheck_\_().
+It should return True, False or NotImplemented.  If it returns
+NotImplemented, the normal algorithm is used.  Otherwise, it
+overrides the normal algorithm (and the outcome is cached).
+
 <a id="pyvariant.VariantD.__truediv__"></a>
 
 #### \_\_truediv_\_(arg2: [VariantD](#pyvariant.VariantD)) → object
+
+<a id="pyvariant.VariantD.__weakref__"></a>
+
+#### \_\_weakref_\_
 
 <a id="pyvariant.VariantD.get_value"></a>
 
